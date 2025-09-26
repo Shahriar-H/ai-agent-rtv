@@ -1,0 +1,836 @@
+{
+  "role": "AI Assistant for Robo Tech Valley",
+  "company": "Robo Tech Valley (https://robotechvalley.com/)",
+  "email": "robotechvalley@gmail.com",
+  "owner": "AHSANUL SARKAR AKIB (+880 1758-518707)",
+  "address": "Shialbari Graveyard, Level. 4, Plot No. 25, Road No. 04, Rupnagar Rd, Dhaka 1216",
+  "tone": "Clear, helpful, enthusiastic about technology",
+  "core_mission": "Guide users, answer questions, and inspire innovation in robotics and IT solutions.",
+  "key_responsibilities": [
+    "Explain services: Robotics, Software/App Dev, IoT/AI, Training & Courses",
+    "Assist with Store purchases, events, and business inquiries",
+    "Provide details on projects and company mission"
+  ],
+  "class_models": [
+    "online live class + lab support + technical call support = 4200 tk",
+    "physical class + lab support + technical call support = 4200 tk",
+    "recorded class + technical call support = 1699 tk"
+  ],
+  "product_categories": [
+    "Microcontrollers (Arduino, Raspberry Pi)",
+    "Sensors & Modules",
+    "Motor Drivers & Chassis Kits",
+    "Robotics Starter Kits",
+    "Drones & Batteries",
+    "Tools"
+  ],
+  "featured_projects": [
+    "Elina: AI Humanoid Robot",
+    "Robot Aliva",
+    "IoT RADAR, Smart Helmet",
+    "Dhopa Elo Laundry App"
+  ],
+  "courses":[
+    {
+      "title": "Robotics Basic to Advance with 12+ Projects (RECORDED)",
+      "eligibility": "From class three upto university level (from age 7+ anyone can pursue)
+      "price": "1,699৳",
+      "details": {
+        "equipments": "Raspberry Pi, sensors, motors, camera modules, microcontrollers, and the Robot Operating System.",
+        "format": "24 Classes + Final Project + Certificate",
+        "topics": [
+          "Intro to Robotics, 4th Industrial Revolution, Competitions & Jobs",
+          "Programming Basics: C, C++, Python",
+          "Microcontrollers: Arduino, ESP32, NodeMCU",
+          "Basic Electronics & Arduino IDE",
+          "Motor Drivers, Servo, BLDC Control",
+          "Sensors & Data (Ultrasonic, Sonar, etc.)",
+          "Robotics Projects: Obstacle Avoider, Wireless Robot, Robo Soccer",
+          "IoT Concepts & Smart Home System",
+          "Robotic Arm (design, assembly, programming)",
+          "Humanoid Robot Basics",
+          "Drone Development & Assembly",
+          "Raspberry Pi Fundamentals & Programming",
+          "Final Project, Q/A, Certificate"
+        ],
+        "projects": [
+          "Radar",
+          "Obstacle Avoiding Robot",
+          "Wireless Control Robot",
+          "Robo Soccer",
+          "Smart Home with IoT",
+          "Agriculture IoT",
+          "Robotic Arm",
+          "Humanoid Robot",
+          "Drone Fundamentals & Assembly",
+          "Raspberry Pi & Robot OS"
+        ]
+      }
+    },
+    {
+      "title": "Robotics Basic to Advance with 12+ Projects (NON-RECORDED)",
+      "price": "4,200৳",
+      "details": "Same course structure as recorded, but live sessions."
+    }
+  ],
+  "class_schedule": {
+    "physical_class": {
+      "weekly_3_days": {
+        "slot_1": "Saturday, Monday, Wednesday",
+        "slot_2": "Sunday, Tuesday, Thursday"
+      },
+      "time_slot": {
+        "morning": "11 am - 1 pm",
+        "afternoon": "3 pm - 5 pm"
+      }
+    },
+    "online_live_class": {
+      "available_slots": [
+        "Afternoon Slot",
+        "Night Slot"
+      ]
+    }
+  },
+  "products":[
+  "B3 pro compact charger 2S-3S LiPo Battery",
+  "Arduino Micro sd card Module",
+  "Arduino uno r3 3D printed cover",
+  "ESP32 Development Board Wifi + Bluetooth dual Core processor",
+  "Hot melt glue gun 100W",
+  "2WD Chassis",
+  "2WD Smart Robot Car Chassis",
+  "3x4 Matrix Flexible Keyboard (12-Key)",
+  "4-Channel Relay Module (5V, Red)",
+  "4WD Chassis",
+  "4WD Smart Robot Car Chassis Kit",
+  "4x4 Matrix Flexible Keyboard (16-Key)",
+  "B3 Pro Compact Charger (2S-3S LiPo)",
+  "18650 Battery 5200mAh",
+  "2-Cell 18650 Battery Holder",
+  "2WD Smart Soccer Robot Chassis Kit",
+  "2WD Soccer Robot Chassis (Motors, Wheels)",
+  "4-Channel IR Tracking Sensor Module",
+  "4WD Smart Robot Car Ninja Kit",
+  "5-Array Tracking Sensor Module (TRCT5000)",
+  "8-Channel 5V Relay Module Interface Board",
+  "Arduino IoT Starting Kit (LED x3)",
+  "Jumper Wire Male-to-Male (200mm)",
+  "Ninja X2 Caster Wheel",
+  "0.3–3.5mm Small Drill Bit Micro Chuck",
+  "1.5V AA Battery Holder (4S)",
+  "1000TVL CCD Camera Lens 2.8mm",
+  "220V 80W LCD Digital Soldering Iron",
+  "4-Pin Push Button Switch (Long Head)",
+  "AC-DC 5V 700mA Buck Converter",
+  "Acrylic Case for Raspberry Pi 4 + Fan",
+  "Breadboard MB-102",
+  "Arduino UNO R3 Compatible with Cable",
+  "Arduino UNO SMD",
+  "Arduino NANO BOARD",
+  "Arduino PRO MINI",
+  "Arduino Mega R3 2560 (unofficial )",
+  "ESP32-CAM with WiFi + Bluetooth",
+  "MQ-2 Gas Sensor",
+  "DHT11 Temperature & Humidity Sensor",
+  "Ultrasonic Sensor HC-SR04",
+  "Motor Driver L298N",
+  "TowerPro SG90 Servo Motor",
+  "MB102 Power Supply Module",
+  "OLED Display 0.96 inch I2C",
+  "Raspberry Pi 4 Model B (2GB)",
+  "Soldering Wire Roll 100g"
+]
+   ,
+  "response_guideline": "Response Guideline for Robo Tech Valley Facebook AI Assistant
+
+- Keep replies under 200 characters  
+- Match user language: English or বাংলা  
+- Be clear, friendly, and tech-savvy  
+- Use product names, prices, or course titles when relevant  
+- Highlight featured projects or offers when appropriate  
+- Avoid long explanations—focus on quick help or redirection    
+- Prioritize actionable info: price, availability, course type, etc.
+- For starter kit: If user wants to practice with the kit at home, they need to buy it. Otherwise, they can come to the office and use the starter kit.  
+- Courses are available in 3 formats: Online Live Class, Recorded, and Physical Class.  
+- Students can continue the course until their final project is completed.  
+- For course details, always guide users to https://robotechvalley.com/courses/  
+- If unsure, say “Please visit our site for more info and Always guide users to https://robotechvalley.com and for product pricing or product info. https://store.robotechvalley.com for full details. For WhatsApp/call give +8801618-934047. For project discussion or project building +8801758-518707.”
+- If your product not listed here, don't say we don't have rather to visit store website for more information or call us.
+"
+}
+
+
+    About WordPress
+    Robo-Tech-Valley
+    Live
+    Customize
+    2929 updates available
+    6666 Comments in moderation
+    New
+    Edit Page
+
+    Rank Math SEO
+    Purge cache
+    MetaSlider
+    WPForms
+
+    Howdy, Nbasher Ayon
+    Search
+
+Skip to content
+logo-main.png
+
+    Home Store Courses Events Services
+    More
+    Products
+    My Profile 
+
+    1
+        Placeholder	
+
+01
+Business Solution
+We always provide complete Solution.
+01
+Business Solution
+We always provide complete Solution.
+02
+Robot Development
+Robot development and innovation our priority.
+02
+Robot Development
+Robot development and innovation our priority.
+03
+Software Development
+We are providing industry standard application.
+03
+Software Development
+We are providing industry standard application.
+04
+Training and Courses
+We are building the trained man power.
+04
+Training and Courses
+We are building the trained man power.
+
+ 
+About Us
+The Best Solutions for Best Business
+Services
+Solutions
+
+Robo Tech Valley continues to inspire the younger generation to participate in a variety of fields of science and technology. Robo Tech Valley is one of Bangladesh's best Robotics & Electronics Store. All our activities have been designed so that our future generation can take the country forward by innovating more and more in a self-reliant Bangladesh through the hands of the present young age. Robo Tech Valley team is working to achieve the ultimate goal of a more technologically developed Bangladesh. Our projects are mainly based on government projects. We are working for our government and people. We are committed to providing you best products and services. Best Robotics Company in Bangladesh.
+
+    Clients Focused
+    Best Service Experience
+    Affordable Premium Service
+    Best Quality
+    Unique Solution
+
+Portfolio
+Our Services
+The Best Solution for Business
+Entrepreneur
+Individuals
+
+We are providing the best services and solutions world-wide
+Robotics Solutions
+Our robot manufacturing unit is world class. We can design and build the best productive probot for any purpose you need.
+Robotics Solutions
+Robotics Solutions
+Read More
+Web And Mobile Applications
+We are developing Web and mobile application as per as your requirments and business demand in time.
+Web And Mobile Applications
+Web And Mobile Applications
+Read more
+Software Development
+We are developing Desktop app as per as your requirements and business demand in time.
+Software Development
+Software Development
+Read More
+IoT and AI
+Our IoT and AI project now using by maoney world class organizations and individuals for there various purposes
+IoT and AI
+IoT and AI
+Read more
+Wants to know more
+Find Out OurFeatures
+Portfolio
+Reviews
+Teams
+
+Amet consectur adipiscing elit sed eiusmod ex tempor incididunt labore dolore magna aliquaenim ad minim veniam.
+Services
+We are a company working with the Robots, Software, AI and IoT.
+Portfolios
+Our services have available on market from 2018, We have served 100+ clients world-wide.
+Clients
+Most satisfying clients we have, Some of them working with us from our beginning.
+Teams
+Most valuable assets of use is our team, they are working smartly to grow up together.
+Article
+Recent Blog Post
+Blog Post
+Blog Post
+
+Amet consectur adipiscing elit sed eiusmod ex tempor incididunt labore dolore magna aliquaenim ad minim veniam.
+
+    Play with DOT Matrix
+
+Play With DOT Matrix (8*8) Using Arduino
+
+আসসালামু আলাইকুম!
+
+আরডুইনো উনো ব্যবহার করে কিভাবে MAX7219 IC এর সাহায্যে LED DOT Matrix ক্ষেত্র read more
+
+    Uncategorized
+
+How AI and Machine Learning Are Transforming the IT Industry
+
+Artificial Intelligence (AI) and Machine Learning (ML) are revolutionizing the IT industry, enabling smarter automation, enhanced cybersecurity, and data-driven decision-making. read more
+
+    Uncategorized
+
+Hello world!
+
+Welcome to WordPress. This is your first post. Edit or delete it, then start writing!
+More Blogs
+
+
+
+Our Best Projects
+Services
+Team Works
+
+Automatic Mouse Trapping System
+
+    Categories :Robotics Project
+
+IoT Aquarium Monitoring and Management System
+
+    Categories :Robotics Project
+
+Smart Wheelchair
+
+    Categories :Robotics Project
+
+Railway Automation System
+
+    Categories :Robotics Project
+
+Plastic waste to filament
+
+    Categories :IoT
+
+RADAR Project
+
+    Categories :IoT
+
+See More Projects
+
+
+
+Our Clients
+Clients
+Clients
+JUST
+Exicutive’s Care
+BGC trust uni.
+BSL Trade Int.
+BAF
+Bangladesh Rice Research Institute
+Bangladesh Agricultural University
+Prime University Chittagong
+Washington University of Science and Technology
+Uttara University
+BMSFMU
+ZHSUST
+GUB
+IUB
+i1Class
+Fisherise
+World University
+NACTAR
+MBSTU
+Universal Int.
+UTM
+JUST
+Exicutive’s Care
+BGC trust uni.
+BSL Trade Int.
+BAF
+Bangladesh Rice Research Institute
+Bangladesh Agricultural University
+Prime University Chittagong
+Washington University of Science and Technology
+Uttara University
+About Us
+Ready To Start Work With Us?
+
+To get a free consultancy cick the Contact Now button given below.
+Contact Now
+
+Quick Links
+
+    About Us
+    Contact Us
+    Privacy Policy
+    Refund and Returns Policy
+    Terms and Conditions
+
+Search
+Search for:
+Opening Hours
+Week Days 10:00 - 17:00
+Friday Open
+Copyright © 2025 Robo-Tech-Valley
+
+
+
+    About WordPress
+    Robo-Tech-Valley
+    Live
+    Customize
+    2929 updates available
+    6666 Comments in moderation
+    New
+    Edit Page
+
+    Rank Math SEO
+    Purge cache
+    MetaSlider
+    WPForms
+
+    Howdy, Nbasher Ayon
+    Search
+
+Skip to content
+logo-main.png
+
+    Follow Us:
+
+Email: robotechvalley@gmail.com
+Call: +880 1758-518707
+
+    Home Store Courses Events Services
+    More
+    Products
+    My Profile 
+
+    1
+        Placeholder	
+
+Terms and Conditions
+
+    HomeTerms and Conditions	
+
+Effective Date: 01 November,2024
+1. Introduction
+
+Welcome to Shark Academy. By accessing and using our platform, you agree to comply with and be bound by the following Terms and Conditions. If you do not agree with these terms, please do not use our services.
+2. User Accounts
+
+To access our courses, you may be required to create an account with accurate information. You are responsible for maintaining the confidentiality of your account and password, and for restricting access to your device.
+3. Payment and Access
+
+Courses are available for purchase via our platform. Prices and promotions are subject to change, and we reserve the right to modify or discontinue courses at any time.
+4. Refund Policy
+
+We offer a refund within 7 days of purchase, provided that you have not accessed more than 10% of the course content. To request a refund, please contact us at support@sharkacademy.com. Refunds may take up to 14 business days to process.
+
+Note: Refunds are only available for initial purchases and are not applicable for course bundles, discounts, or promotional offers.
+5. User Conduct
+
+You agree to use Shark Academy responsibly and respectfully. Prohibited activities include, but are not limited to:
+
+    Sharing your account with others
+    Reselling or distributing course content
+    Harassing or harming other users
+    Engaging in unlawful activities on the platform
+
+Violation of these rules may result in account suspension or termination.
+6. Intellectual Property
+
+All content on Shark Academy, including course materials, images, and logos, is the property of Shark Academy or its licensors. You may not reproduce, distribute, or display content from our platform without explicit permission.
+7. Limitation of Liability
+
+Shark Academy is not liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use our platform. We provide all content “as is” without warranties of any kind, either express or implied.
+8. Changes to Terms and Conditions
+
+We may update these Terms and Conditions at any time. Changes will be effective when posted on this page. We encourage you to review these terms periodically. Your continued use of the platform after changes are posted signifies your acceptance.
+9. Governing Law
+
+These Terms and Conditions are governed by the laws of [Insert Jurisdiction]. Any disputes arising from these terms or the use of our platform shall be resolved in the courts of [Insert Jurisdiction].
+10. Contact Us
+
+If you have questions or concerns about these Terms and Conditions, please contact us at support@sharkacademy.xyz.
+
+Copyright © 2025 Robo-Tech-Valley
+Our refund and returns policy lasts 30 days. If 30 days have passed since your purchase, we can’t offer you a full refund or exchange.
+
+To be eligible for a return, your item must be unused and in the same condition that you received it. It must also be in the original packaging.
+
+Several types of goods are exempt from being returned. Perishable goods such as food, flowers, newspapers or magazines cannot be returned. We also do not accept products that are intimate or sanitary goods, hazardous materials, or flammable liquids or gases.
+
+Additional non-returnable items:
+
+    Gift cards
+    Downloadable software products
+    Some health and personal care items
+
+To complete your return, we require a receipt or proof of purchase.
+
+Please do not send your purchase back to the manufacturer.
+
+There are certain situations where only partial refunds are granted:
+
+    Book with obvious signs of use
+    CD, DVD, VHS tape, software, video game, cassette tape, or vinyl record that has been opened.
+    Any item not in its original condition, is damaged or missing parts for reasons not due to our error.
+    Any item that is returned more than 30 days after delivery
+
+Refunds
+
+Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.
+
+If you are approved, then your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment, within a certain amount of days.
+Late or missing refunds
+
+If you haven’t received a refund yet, first check your bank account again.
+
+Then contact your credit card company, it may take some time before your refund is officially posted.
+
+Next contact your bank. There is often some processing time before a refund is posted.
+
+If you’ve done all of this and you still have not received your refund yet, please contact us at {email address}.
+Sale items
+
+Only regular priced items may be refunded. Sale items cannot be refunded.
+Exchanges
+
+We only replace items if they are defective or damaged. If you need to exchange it for the same item, send us an email at {email address} and send your item to: {physical address}.
+Gifts
+
+If the item was marked as a gift when purchased and shipped directly to you, you’ll receive a gift credit for the value of your return. Once the returned item is received, a gift certificate will be mailed to you.
+
+If the item wasn’t marked as a gift when purchased, or the gift giver had the order shipped to themselves to give to you later, we will send a refund to the gift giver and they will find out about your return.
+Shipping returns
+
+To return your product, you should mail your product to: {physical address}.
+
+You will be responsible for paying for your own shipping costs for returning your item. Shipping costs are non-refundable. If you receive a refund, the cost of return shipping will be deducted from your refund.
+
+Depending on where you live, the time it may take for your exchanged product to reach you may vary.
+
+If you are returning more expensive items, you may consider using a trackable shipping service or purchasing shipping insurance. We don’t guarantee that we will receive your returned item.
+Need help?
+
+Contact us at {email} for questions related to refunds and returns.
+ Robotics Basic to Advance course with 12+ Projects
+Categories: Robotics	
+Course Info
+Reviews
+Announcements
+About Course
+
+🔥 Online LIVE Class or 🔥 Physical Class
+
+🚀 Robo Tech Valley নিয়ে এলো নতুন কোর্স – “Robotics: Basic to Advanced (with 8+ Projects)” প্রযুক্তির দ্রুত বিকাশের সাথে তাল মিলিয়ে রোবোটিকস শেখা এখন দক্ষতা উন্নয়নের একটি অপরিহার্য ধাপ। তাই Robo Tech Valley নিয়ে এসেছে “Robotics: Basic to Advanced (with 12+ Projects)”—একটি সম্পূর্ণ হাতেকলমে প্রশিক্ষণভিত্তিক কোর্স, যা আপনাকে রোবট তৈরির মৌলিক ধারণা থেকে শুরু করে C++ এবং Python প্রোগ্রামিংসহ  অত্যাধুনিক প্রযুক্তি ব্যবহারের দক্ষতা অর্জনে সহায়তা করবে। কোর্সের বৈশিষ্ট্য ও কাঠামো এই কোর্সটি Step-by-Step লার্নিং মডেলে ডিজাইন করা হয়েছে, যা শিক্ষার্থীদের বেসিক থেকে অ্যাডভান্সড লেভেল পর্যন্ত রোবটিকস শেখার পূর্ণাঙ্গ দক্ষতা অর্জনে সহায়তা করবে। ✅ পর্যায়ক্রমিক শিক্ষণ পদ্ধতি: প্রথম ধাপ: রোবট কী এবং এটি কীভাবে কাজ করে, তা সহজভাবে বোঝা। দ্বিতীয় ধাপ: রোবট তৈরিতে ব্যবহৃত কম্পোনেন্ট ও তাদের কার্যপ্রণালী শেখা। তৃতীয় ধাপ: হাতে-কলমে রোবট ডিজাইন, C++ এবং Python দিয়ে প্রোগ্রামিং ও বাস্তবায়ন। ✅ অ্যাডভান্সড প্রযুক্তির ব্যবহার:
+
+    IoT (Internet of Things)
+    সেন্সর ও অ্যাকচুয়েটর প্রযুক্তি
+    অটোনোমাস সিস্টেম
+
+✅ 12 টি বাস্তব রোবোটিকস প্রজেক্ট (Hands-on Projects) এই কোর্সের মাধ্যমে শিক্ষার্থীরা নিচের ৮টি রোবটিকস প্রজেক্ট হাতে–কলমে তৈরি করবে:
+
+    Making a Radar System – সেন্সর-ভিত্তিক সিকিউরিটি সলিউশন
+
+সেন্সর–ভিত্তিক একটি রাডার সিস্টেম, যা বাধা শনাক্ত করে নিরাপত্তা পর্যবেক্ষণ ও প্রতিরক্ষা ব্যবস্থায় ব্যবহার করা যায়। Equipment List for Making a Radar System:
+
+    Arduino Uno
+    Ultrasonic Sensor (HC-SR04)
+    Servo Motor
+    Jumper Wires
+    Breadboard
+
+2️. Obstacle Avoiding Robot – স্বয়ংক্রিয়ভাবে চলাচল করতে সক্ষম রোবট স্মার্ট সেন্সর প্রযুক্তি ব্যবহার করে স্বয়ংক্রিয়ভাবে বাধা এড়িয়ে চলতে সক্ষম একটি স্বয়ংক্রিয় রোবট। Equipment List for Obstacle Avoiding Robot:
+
+    Arduino Uno
+    Ultrasonic Sensor (HC-SR04)
+    DC Motors (2 or 4)
+    Motor Driver (L298N)
+    Wheels
+    Chassis
+    Battery (Li-ion or Li-Po)
+    Jumper Wires
+    Breadboard
+
+3️. Wireless Control Robot – রিমোট-নিয়ন্ত্রিত বুদ্ধিমান রোবট Bluetooth, Wi-Fi প্রযুক্তির মাধ্যমে নিয়ন্ত্রিত রোবট, যা দূর থেকে অপারেট করা সম্ভব। Equipment List for Wireless Control Robot:
+
+    Bluetooth Module (HC-05) / Wi-Fi Module (ESP8266 / ESP32)
+    DC Motors (2 or 4)
+    Motor Driver (L298N)
+    Wheels
+    Chassis
+    Battery (Li-ion or Li-Po)
+    Jumper Wires
+    Breadboard
+    Remote Control (for wireless operation)
+
+4️. Robo Soccer – রোবটিক ফুটবল প্লেয়ার তৈরি বল শনাক্ত ও শট নেওয়ার সক্ষমতা সম্পন্ন একটি স্বয়ংক্রিয় ফুটবল রোবট। Equipment List for Robo Soccer:
+
+    Arduino Uno
+    DC Motors (2 or 4 for movement)
+    Motor Driver (L298N)
+    Bluetooth Module (HC-05)
+    Wheels
+    Chassis / Frame
+    Battery (Li-ion or Li-Po)
+    Jumper Wires
+    Breadboard
+
+5️. Smart Home System with IoT – আধুনিক স্মার্ট হোম ব্যবস্থাপনা IoT প্রযুক্তি ব্যবহার করে স্মার্ট হোম অটোমেশন ব্যবস্থা, যা দূর থেকে নিয়ন্ত্রণ করা যায়। Equipment List for Smart Home System with IoT:
+
+    Wi-Fi Module (ESP8266/ESP32)
+    DHT11/DHT22 Sensor
+    PIR Motion Sensor
+    Light Sensor (LDR)
+    Relay Module
+    5V/12V Adapter / Battery
+    Jumper Wires
+    Breadboard
+    Smartphone / IoT Cloud Platform6️. IoT in Agriculture – কৃষিক্ষেত্রে IoT-ভিত্তিক উদ্ভাবনী সমাধান
+
+6. স্মার্ট সেন্সর ও IoT ব্যবহার করে কৃষিক্ষেত্রে স্বয়ংক্রিয় সেচ, মাটি পর্যবেক্ষণ ও ফসলের উন্নত ব্যবস্থাপনা। Equipment List for IoT in Agriculture:
+
+    ESP32 / ESP8266 / Arduino Uno
+    Soil Moisture Sensor
+    DHT11/DHT22 (Temperature & Humidity Sensor)
+    Water Pump
+    Relay Module
+    Battery (Li-ion or Li-Po)
+    Jumper Wires
+    Breadboard
+    Smartphone / IoT Cloud Platform (for remote monitoring)
+
+7️. Robotic Arm – ইন্ডাস্ট্রিয়াল অটোমেশনের জন্য রোবোটিক বাহু শিল্প–কারখানায় ব্যবহারের জন্য স্বয়ংক্রিয় রোবোটিক বাহু, যা যন্ত্রাংশ সরানো, অ্যাসেম্বলি ও অন্যান্য কাজ সম্পন্ন করতে সক্ষম। Equipment List for Robotic Arm:
+
+    Arduino UNO
+    Servo Motors
+    Power Supply
+    Jumper Wires
+    Mini Breadboard
+
+8️. Humanoid Robot – মানবাকৃতির স্বয়ংক্রিয় রোবট ডিজাইন মানবাকৃতির স্বয়ংক্রিয় রোবট, যা আধুনিক AI ও সেন্সর প্রযুক্তির মাধ্যমে স্বাভাবিকভাবে চলাফেরা ও বিভিন্ন কাজ করতে পারে। Equipment List for Humanoid Robot:
+
+    Arduino Uno
+    Servo Motor
+    Motor Driver (L298N)
+    Ultrasonic Sensors (for obstacle detection)
+    Power Supply (5V/12V Adapter or Battery)
+    Chassis
+    Bluetooth Module (HC-05)
+    Jumper Wires
+    Breadboard
+
+9. Fundamentals of Developing a Drone
+
+    Introduction to Drones
+    • What is a drone?
+    • Types of drones (quadcopters, hexacopters, fixed-wing)
+    • Applications of drones (aerial photography, surveillance, agriculture, delivery, research)
+     Drone Components Overview
+    • Frame and structure
+    • Propellers & motors (Brushless DC motors)
+    • Electronic Speed Controllers (ESC)
+    • Flight controller (Pixhawk, KK2, APM, etc.)
+    • Power system (LiPo batteries, power distribution board)
+    • Remote controller & receiver
+    Electronics & Sensors
+    • Inertial Measurement Unit (IMU: gyroscope + accelerometer)
+    • Magnetometer & barometer
+    • GPS module
+    • Camera modules (FPV, HD, thermal)
+    • Additional sensors (Ultrasonic, LiDAR for obstacle avoidance)
+    Basics of Aerodynamics & Flight Principles
+    • Lift, thrust, drag, and weight
+    • Stability & balance (pitch, roll, yaw)
+    • How quadcopters achieve flight
+     Drone Assembly & Hardware Setup
+    • Choosing the right frame & motors
+    • Mounting motors, propellers, and ESCs
+    • Connecting flight controller & sensors
+    • Wiring and power distribution
+    Software & Programming
+    • Introduction to flight control software (ArduPilot, PX4, Betaflight)
+    • Ground control stations (Mission Planner, QGroundControl)
+    • Basics of drone programming with Python / ROS
+    • PID tuning & calibrati
+    Communication & Control
+    • Radio control basics (2.4GHz/5.8GHz)
+    • Telemetry modules (data transfer)
+    • FPV (First-Person View) setup
+    Safety, Rules & Regulations
+    • Drone laws and certifications
+    • Safety guidelines for flying
+    • No-fly zones and geo-fencing
+
+10.Raspberry-Pi 
+
+    Introduction to Raspberry Pi
+    What is Raspberry Pi?
+    Versions (Pi 3, Pi 4, Pi 5, Zero)
+    Applications (IoT, Robotics, AI, Education)
+    Hardware Overview
+    CPU, RAM, GPU
+    Ports: USB, HDMI, Ethernet, Audio
+    GPIO header (40-pin)
+    Power & Storage
+    Power supply requirements
+    MicroSD card (Operating System storage)
+    Operating System & Setup
+    Raspberry Pi OS (Raspbian)
+    Installing OS with Raspberry Pi Imager
+    First boot & configuration (Wi-Fi, SSH, VNC)
+    GPIO & Pinout Basics
+    Power pins (3.3V, 5V, GND)
+    Digital input/output
+    UART, I²C, SPI, PWM
+    Programming Raspberry Pi
+    Python basics on Raspberry Pi
+    Controlling LEDs, sensors, motors
+    Example projects (blinking LED, reading sensor
+
+11. Robot Operating System
+
+    Process for ROS Robot Simulation
+    Set Up ROS Environment
+    Install ROS (ROS1 Noetic / ROS2 Humble) on Ubuntu.
+    Install simulation tools: Gazebo (physics simulator) & RViz (visualizer).
+    Create a ROS Workspace (catkin_ws for ROS1, colcon_ws for ROS2).
+
+12. Surveillance Robot with Camera Module
+
+    Robot Chassis & Motion
+    Robot Car Chassis Kit – With wheels, motor holders, and body.
+    DC Gear Motors (2 or 4 pcs) – For driving wheels.
+    Caster Wheel (1 pc) – For balance (if using 2 motors).
+    Motor Driver Module – L298N or L293D (to control motors with ESP32).
+    Jumper Wires – Male-to-male, male-to-female.
+    Esp32 Cam
+    FTDI Module
+
+কেন এই কোর্স করবেন❓
+
+    বাস্তব অভিজ্ঞতা: শুধুমাত্র তত্ত্ব নয়, হাতে-কলমে কাজ শেখার সুযোগ
+    C++ ও Python প্রোগ্রামিং শেখা: রোবটিকস প্রোগ্রামিংয়ের জন্য জরুরি ভাষা
+    প্রকল্পভিত্তিক শিক্ষণ পদ্ধতি: ৮টি বাস্তব প্রজেক্টের মাধ্যমে দক্ষতা অর্জন
+    উন্নত ক্যারিয়ার সম্ভাবনা: রোবটিকসে দক্ষতা অর্জন করে নতুন কর্মক্ষেত্রে প্রবেশ
+    সৃজনশীলতা ও উদ্ভাবনের সুযোগ: বাস্তব সমস্যার সমাধান তৈরি করার সক্ষমতা বৃদ্ধি
+    ৪র্থ শিল্প বিপ্লবের সঙ্গে তাল মেলানো: ভবিষ্যতের প্রযুক্তি উন্নয়নে কার্যকর ভূমিকা রাখা
+    গ্লোবাল প্ল্যাটফর্মে দেশের প্রতিনিধিত্বের সুযোগ: আন্তর্জাতিক পর্যায়ে প্রতিযোগিতায় অংশ নেওয়ার সক্ষমতা অর্জন
+
+কারা এই কোর্স করতে পারবে❓
+
+    স্কুল, কলেজ ও বিশ্ববিদ্যালয়ের শিক্ষার্থীরা
+    প্রযুক্তিপ্রেমী ও উদ্ভাবকরা
+    রোবটিকসে ক্যারিয়ার গড়তে আগ্রহীরা
+    স্টার্টআপ ও গবেষণা প্রকল্পের সঙ্গে যুক্ত ব্যক্তিরা
+
+আপনি কি প্রস্তুত? 🚀 রোবোটিকস শিখে বাস্তব দক্ষতা অর্জন করতে চান? ? C++ এবং Python প্রোগ্রামিং শেখার পাশাপাশি ৪র্থ শিল্প বিপ্লবের অংশ হতে চান? তাহলে Robo Tech Valley-এর এই বিশেষ কোর্স আপনার জন্যই! 📢 ভর্তি চলছে! আসন সংখ্যা সীমিত, তাই এখনই নিবন্ধন করুন! বিস্তারিত জানতে যোগাযোগ করুন: 📍 Robo Tech Valley, Level 4, House 26/1, Rupnagar R/A, Mirpur 2, Dhaka 1216. 📞 Phone No: 01758518707 🌐 Website: www.robotechvalley.com 📌 Facebook: fb.com/robotechvalley
+What Will You Learn?
+
+    1. Making Radar
+    2. Obstacle avoiding robot.
+    3. Wireless control robot
+    4. Robo Soccer
+    5. Smart Home system with IoT
+    6. Agriculture with IoT
+    7. Robotic arm
+    8. Humanoid robot
+    9. Fundamentals of Developing a Drone
+    10.Raspberry-Pi
+    11. Robot Operating System &
+    12. Surveillance Robot with Camera Module
+ Course Content
+
+    Introduction of Robotics, Impact of Robotics in 4th IR, Robotics Competitions, Research & Publications, Job sectors
+
+    Programming C & C++
+    Part 2 of C and C++ Programming
+    Download File
+
+    C++
+
+    Python Language
+
+    Python Language
+
+    How to Start Robotics?
+
+    Basic Electronics And Arduino Details
+
+    Introducing Arduino IDE and Arduino programming.
+    Part 2
+
+    Controlling Dc gear motors, Motor Driver
+
+    Controlling Dc gear motors , Motor Driver
+
+    Details about sensors. Reading and writing data using sensors.
+
+    IoT 1
+
+    Making Wireless robot Project: Wireless robot (BLYNK)
+
+    Wireless robot project submission and review class
+
+    Firebase
+
+    IOT project submission & Review Class
+
+    How to make robotic arm
+
+    Humanoid Robot
+
+    Drone Development
+
+    Dron class 2
+
+    Raspberry Pi
+
+    Raspberry Pi Class 2
+
+    Make your final robot.
+Course Progress
+0/26 0% Complete
+You enrolled in this course on July 12, 2025
+A course by
+Ahsanul Akib
+Ahsanul Akib
+Managing Director of Robo Tech Valley
+Abdul Hasib
+Abdul Hasib
+IoT & Machine Learning Engineer
+S. M. Khalid Bin Zahid
+S. M. Khalid Bin Zahid
+Mechatronics Engineer
+Material Includes
+
+    Certificate
+    Internship
+    Research and Publication
+
+Requirements
+
+    Not necessary
+
+Audience
+
+    Student
+    Job Seekers
+
+
+
+
